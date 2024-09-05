@@ -24,3 +24,9 @@ Whether you're building a new game mode, creating complex in-game systems, or si
 ### Optional
 [GIT](https://git-scm.com/download)
 
+## Usage
+```npm install @teseractmcs/server-api```
+
+or
+
+```pnpm install @teseractmcs/server-api```
